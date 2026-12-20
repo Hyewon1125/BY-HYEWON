@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Work Detail — DEEPER®</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+KR:wght@400;500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="index.html" class="header-back-link">← Back to Archive</a>
+      <a href="index.html" class="brand" aria-label="Home">
+        <img src="logo.png" alt="HYEWON" class="brand-logo-img" onerror="this.style.display='none'; this.nextElementSibling.style.display='inline-flex';" />
+        <span class="brand-logo-placeholder">[ CHAR LOGO ]</span>
+        <span class="brand-text">BY HYEWON</span>
+      </a>
+    </div>
+  </header>
+
+  <main class="page-container detail-stage-wrap">
+    <article class="detail-split">
+      <!-- Left: Full Original Uncropped Artwork / Video (Fixed height so arrows stay centered) -->
+      <div class="detail-artwork-frame" id="detailArtworkWrap">
+        <button class="series-arrow-btn series-prev" id="slidePrevBtn" type="button" aria-label="이전 이미지" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M15 18L9 12L15 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <img id="detailImage" class="detail-artwork-img" src="" alt="" />
+        <video id="detailVideo" class="detail-artwork-video" controls autoplay loop playsinline></video>
+        <div class="placeholder-box detail-placeholder" id="detailPlaceholder">
+          <span>[ FULL ORIGINAL ARTWORK / PHOTO ]</span>
+        </div>
+
+        <button class="series-arrow-btn series-next" id="slideNextBtn" type="button" aria-label="다음 이미지" hidden>
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M9 18L15 12L9 6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+          </svg>
+        </button>
+
+        <span class="series-counter" id="slideCounter" hidden>1 / 1</span>
+      </div>
+
+      <!-- Right: Short Description & Minimal Metadata -->
+      <div class="detail-info">
+        <span class="detail-pill" id="detailPill">#개인 작업 · 2026</span>
+        <h1 class="detail-title" id="detailTitle">Silent Figure Sketch</h1>
+        <p class="detail-desc" id="detailDesc"></p>
+
+        <dl class="detail-meta-list">
+          <div class="detail-meta-row">
+            <dt>CATEGORY</dt>
+            <dd id="detailCategory">Illustration · #개인 작업</dd>
+          </div>
+          <div class="detail-meta-row">
+            <dt>YEAR</dt>
+            <dd id="detailYear">2026. 03</dd>
+          </div>
+          <div class="detail-meta-row">
+            <dt>TOOL</dt>
+            <dd id="detailMedium">Digital / Charcoal Brush</dd>
+          </div>
+        </dl>
+      </div>
+    </article>
+  </main>
+
+  <!-- Fixed Bottom Project Navigation Bar -->
+  <nav class="detail-bottom-nav" aria-label="Project Navigation">
+    <div class="detail-bottom-nav-inner">
+      <button class="project-nav-btn" id="prevWorkBtn" type="button">← Previous Project</button>
+      <button class="project-nav-btn" id="nextWorkBtn" type="button">Next Project →</button>
+    </div>
+  </nav>
+
+  <script src="js/works-data.js"></script>
+  <script src="js/detail.js"></script>
+</body>
+</html>
